@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci",
+  "crons": [{"path":"/api/jobs/dispatch","schedule":"* * * * *"}],
+  "functions": {
+    "src/app/api/action/route.ts": { "maxDuration": 300 },
+    "src/app/api/stripe/webhook/route.ts": { "maxDuration": 60 },
+    "src/app/api/chat/[id]/route.ts": { "maxDuration": 60 }
+  }
+}

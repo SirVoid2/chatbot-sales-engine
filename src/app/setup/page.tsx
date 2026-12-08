@@ -1,0 +1,2 @@
+export const dynamic='force-dynamic';
+export default function SetupPage(){return <main className="standalone"><h1>Connect your sales workspace</h1><p>The live application needs a Supabase project for secure sign-in, campaign records and customer delivery.</p><p>Set the Supabase URL and keys in the server environment and apply the database migrations. Then connect Gmail in Settings and configure Groq and Stripe using the project setup guide.</p><a href="/login">Open sign-in</a></main>;}
